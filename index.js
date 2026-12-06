@@ -147,7 +147,19 @@ function imageFor(dish) { return null; }
 
 async function start() {
   const { state, saveCreds } = await useMultiFileAuthState('auth');
-  const sock = makeWASocket({ auth: state, printQRInTerminal: true });
+  const sock = makeWASocket({ auth: state });
+  // Pairing code (no QR needed): set PHONE_NUMBER in Railway, e.g. 2348012345678
+  // The bot logs an 8-digit code, you enter it in WhatsApp > Linked devices > Link with phone number instead.
+  const PHONE_NUMBER = (process.env.PHONE_NUMBER || '').replace(/[^0-9]/g, '');
+  if (!state.creds.registered && PHONE_NUMBER) {
+    setTimeout(async () => {
+      try {
+        const code = await sock.requestPairingCode(PHONE_NUMBER);
+        console.log('PAIRING CODE for Chef Padi: ' + code);
+        console.log('Enter this code in WhatsApp > Settings > Linked devices > Link with phone number instead.');
+      } catch (e) { console.log('Pairing code failed: ' + e.message); }
+    }, 3000);
+  }
   sock.ev.on('creds.update', saveCreds);
   sock.ev.on('connection.update', (u) => {
     const { connection, lastDisconnect, qr } = u;
