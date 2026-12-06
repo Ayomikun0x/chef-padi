@@ -1,0 +1,305 @@
+{
+  "bot_name": "Chef Padi",
+  "dishes": [
+    {
+      "difficulty": "Medium",
+      "english": {
+        "ingredients": [
+          "3 cups long-grain parboiled rice",
+          "5 large fresh tomatoes",
+          "2 large red bell peppers (tatashe)",
+          "2 scotch bonnet peppers (atarodo)",
+          "2 large onions",
+          "1/2 cup vegetable oil",
+          "2 tablespoons tomato paste",
+          "2 seasoning cubes",
+          "1 teaspoon curry powder",
+          "1 teaspoon thyme",
+          "1 bay leaf",
+          "Salt to taste",
+          "2 cups chicken or beef stock",
+          "1 cup water, as needed"
+        ],
+        "intro": "Smoky party Jollof Rice, cooked the Nigerian way. Serves 4.",
+        "steps": [
+          "Wash the rice and soak for 10 minutes, then drain.",
+          "Blend tomatoes, peppers, scotch bonnet and 1 onion until smooth.",
+          "Heat oil in a pot. Fry the sliced second onion for 2 minutes, then add tomato paste and fry for 5 minutes until dark red.",
+          "Pour in the blended pepper mix. Cook on medium heat for 15 minutes, stirring, until the oil separates and the raw tomato taste is gone.",
+          "Add curry, thyme, seasoning cubes, salt, bay leaf and stock. Stir and taste - it should be a little salty, the rice will absorb it.",
+          "Add the washed rice and stir well so every grain is coated. Add water if needed - the liquid should be just above the rice.",
+          "Cover with foil and a tight lid. Cook on low heat for 25-30 minutes. Do not open too often.",
+          "When the rice is soft, stir from the bottom, turn off the heat and leave covered for 5 minutes. Serve hot with chicken, plantain or salad."
+        ],
+        "tips": [
+          "For smoky party flavour, let the bottom layer toast a little at the end, but don't burn it.",
+          "Use parboiled long-grain rice - it holds its shape and does not turn to mush."
+        ],
+        "precautions": [
+          "Wash your hands before you start, and wash them again after touching atarodo - it burns your eyes and skin if you touch your face.",
+          "Atarodo is very hot. Do not touch your eyes, nose or mouth after handling it. Wash your hands with soap.",
+          "Hot oil splashes. When you add tomato paste or blended peppers to hot oil, stand back a little and stir with a long spoon. Keep children away from the stove.",
+          "Do not leave the pot unattended on fire. If the pot is too hot, lower the heat - burnt Jollof tastes bitter.",
+          "Make sure the rice is fully cooked and soft before serving. Taste one grain first.",
+          "Turn off the gas / cooker when you finish. Do not leave fire on."
+        ],
+        "remedies": [
+          {
+            "problem": "Rice is too salty",
+            "fix": "Do not add more salt. Add a peeled raw potato to the pot and cook for 10 more minutes on low heat - the potato absorbs some salt. Remove the potato before serving. Next time, taste the stew before adding the rice, it should be only a little salty."
+          },
+          {
+            "problem": "Rice is burnt at the bottom",
+            "fix": "Do not stir the burnt part into the good rice. Turn off the heat, carefully scoop only the good rice from the top into a clean pot. Leave the burnt layer behind. Add a little stock and a slice of bread on top for 5 minutes to absorb the burnt smell, then remove the bread."
+          },
+          {
+            "problem": "Rice is hard / undercooked",
+            "fix": "Do not panic. Sprinkle a little hot water over the rice, cover tightly with foil and lid, and cook on very low heat for 10 more minutes. Do not open it too often. Taste one grain before serving."
+          },
+          {
+            "problem": "Rice is too watery / mushy",
+            "fix": "Take off the lid, turn the heat up a little for 5 minutes to dry the water, then turn it off. Next time use less water - the liquid should only just cover the rice. Do not stir too much while it cooks."
+          },
+          {
+            "problem": "Stew is too peppery / too hot",
+            "fix": "Add a spoon of tomato paste or a little more blended tomato, and a pinch of sugar. Cook for 5 more minutes. Serve with cucumber, salad or cold water on the side. Next time use 1 atarodo instead of 2."
+          },
+          {
+            "problem": "Stew tastes sour / raw tomato taste",
+            "fix": "You did not fry the tomato mix long enough. Cook it longer on medium heat, stirring, until the oil separates and the raw smell is gone - usually 15 minutes. Add a pinch of sugar if it is still sour."
+          },
+          {
+            "problem": "Rice has no smoky flavour",
+            "fix": "It is still good food, do not worry. Next time, let the bottom toast a little at the end on low heat, and use a tight lid with foil so the steam stays in. You can also add a little smoked fish or crayfish for flavour."
+          }
+        ]
+      },
+      "id": "jollof-rice",
+      "name_en": "Jollof Rice",
+      "name_pidgin": "Jollof Rice",
+      "pidgin": {
+        "ingredients": [
+          "3 cups long-grain parboiled rice",
+          "5 big fresh tomatoes",
+          "2 big red bell peppers (tatashe)",
+          "2 scotch bonnet peppers (atarodo)",
+          "2 big onions",
+          "1/2 cup vegetable oil",
+          "2 tablespoons tomato paste",
+          "2 seasoning cubes",
+          "1 teaspoon curry powder",
+          "1 teaspoon thyme",
+          "1 bay leaf",
+          "Salt as e sweet you",
+          "2 cups chicken or beef stock",
+          "1 cup water, if you need am"
+        ],
+        "intro": "Smoky party Jollof Rice, na Nigerian way we go cook am. E go serve 4 people.",
+        "steps": [
+          "Wash the rice, soak am for 10 minutes, then drain am.",
+          "Blend tomatoes, peppers, scotch bonnet and 1 onion until e smooth.",
+          "Heat oil for pot. Fry the second onion wey you slice for 2 minutes, then add tomato paste and fry for 5 minutes until e turn dark red.",
+          "Pour the blended pepper mix inside. Cook am for medium heat for 15 minutes, dey stir am, until oil separate and the raw tomato taste don comot.",
+          "Add curry, thyme, seasoning cubes, salt, bay leaf and stock. Stir am and taste am - e suppose salty small, because rice go absorb am.",
+          "Add the rice wey you wash, stir well make every grain touch the sauce. Add water if you need am - water suppose just cover rice small.",
+          "Cover am with foil and tight lid. Cook for low heat for 25-30 minutes. No dey open am anyhow.",
+          "When rice don soft, stir am from bottom, off the heat and leave am covered for 5 minutes. Serve am hot with chicken, plantain or salad."
+        ],
+        "tips": [
+          "For that smoky party flavour, make the bottom small toast for end, but no burn am.",
+          "Use parboiled long-grain rice - e no go turn to mush."
+        ],
+        "precautions": [
+          "Wash your hand before you start, and wash am again after you touch atarodo - e dey burn eye and skin if you touch your face.",
+          "Atarodo dey hot well well. No touch your eye, nose or mouth after you handle am. Wash your hand with soap.",
+          "Hot oil dey splash. When you add tomato paste or blended pepper inside hot oil, stand small back and stir with long spoon. No allow children near stove.",
+          "No leave pot for fire without watching am. If pot too hot, reduce the heat - burnt Jollof dey taste bitter.",
+          "Make sure rice don cook well and soft before you serve am. Taste one grain first.",
+          "Off gas / cooker when you finish. No leave fire on."
+        ],
+        "remedies": [
+          {
+            "problem": "Rice too salty",
+            "fix": "No add more salt. Add one peeled raw potato inside pot and cook for 10 more minutes for low heat - potato go absorb some salt. Remove the potato before you serve. Next time, taste the stew before you add rice, e suppose salty small only."
+          },
+          {
+            "problem": "Rice burn for bottom",
+            "fix": "No stir the burnt part enter the good rice. Off the heat, carry only the good rice from top go clean pot. Leave the burnt layer behind. Add small stock and one slice of bread on top for 5 minutes to absorb the burnt smell, then remove the bread."
+          },
+          {
+            "problem": "Rice hard / e never cook well",
+            "fix": "No panic. Sprinkle small hot water on top of rice, cover tight with foil and lid, and cook for very low heat for 10 more minutes. No open am anyhow. Taste one grain before you serve."
+          },
+          {
+            "problem": "Rice too watery / e turn to mush",
+            "fix": "Remove the lid, increase heat small for 5 minutes to dry the water, then off am. Next time use less water - water suppose just cover rice small. No stir am too much while e dey cook."
+          },
+          {
+            "problem": "Stew too peppery / too hot",
+            "fix": "Add one spoon of tomato paste or small blended tomato, and small sugar. Cook for 5 more minutes. Serve with cucumber, salad or cold water for side. Next time use 1 atarodo instead of 2."
+          },
+          {
+            "problem": "Stew sour / raw tomato taste",
+            "fix": "You never fry the tomato mix long enough. Cook am longer for medium heat, dey stir, until oil separate and raw smell don comot - usually 15 minutes. Add small sugar if e still sour."
+          },
+          {
+            "problem": "Rice no get smoky flavour",
+            "fix": "E still be good food, no worry. Next time, make the bottom toast small for end for low heat, and use tight lid with foil so steam stay inside. You fit add small smoked fish or crayfish for flavour."
+          }
+        ]
+      },
+      "servings": 4,
+      "time_minutes": 60
+    },
+    {
+      "difficulty": "Easy",
+      "english": {
+        "ingredients": [
+          "2 cups brown cowpeas / black-eyed beans",
+          "2 cups long-grain parboiled rice",
+          "4 large fresh tomatoes",
+          "2 red bell peppers (tatashe)",
+          "2 scotch bonnet peppers (atarodo)",
+          "1 large onion",
+          "1/2 cup palm oil or vegetable oil",
+          "2 seasoning cubes",
+          "1 teaspoon curry powder",
+          "Salt to taste",
+          "Water, as needed",
+          "Optional: smoked fish, crayfish, or boiled meat"
+        ],
+        "intro": "Classic Nigerian Rice and Beans with stew. Filling, cheap and very satisfying. Serves 4.",
+        "steps": [
+          "Pick the beans to remove stones, wash, then boil in plenty of water for 30-40 minutes until soft. Drain and set aside.",
+          "Wash the rice and set aside.",
+          "Blend tomatoes, peppers, scotch bonnet and half the onion until smooth.",
+          "Heat oil in a pot. Fry the remaining sliced onion for 2 minutes, then add the blended mix and cook for 12-15 minutes until thick.",
+          "Add seasoning cubes, curry, salt, and crayfish or smoked fish if using. Stir.",
+          "Add the boiled beans and the washed rice. Stir well.",
+          "Add water - just enough to cover the rice and beans by a finger width. Cover and cook on low heat for 25-30 minutes.",
+          "Check that the rice is soft and the water has dried. Stir gently, leave covered for 5 minutes, then serve hot with stew, plantain or salad."
+        ],
+        "tips": [
+          "Boil the beans separately first - if you cook them together from raw, the rice will overcook before the beans soften.",
+          "Palm oil gives the classic colour and flavour, but vegetable oil works too."
+        ],
+        "precautions": [
+          "Wash your hands before you start, and wash them again after touching atarodo - it burns your eyes and skin.",
+          "Pick stones from the beans carefully. A stone in food can break a tooth.",
+          "Boiling water and hot oil splash. Stand back when you add things to a hot pot, and keep children away.",
+          "Beans must be soft before you eat them. Undercooked beans can upset your stomach - boil them until they are really soft.",
+          "Do not leave the pot unattended on fire. Lower the heat if it is boiling over.",
+          "Turn off the gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "problem": "Beans are still hard",
+            "fix": "Do not eat them yet. Add hot water and boil them longer, 15-20 more minutes, until they are really soft. Next time, soak the beans overnight, or boil them alone first before adding rice."
+          },
+          {
+            "problem": "Rice is hard / undercooked",
+            "fix": "Sprinkle a little hot water over the rice and beans, cover tightly, and cook on very low heat for 10 more minutes. Taste before serving."
+          },
+          {
+            "problem": "Rice is too watery / mushy",
+            "fix": "Take off the lid, cook on medium heat for 5 minutes to dry the water. Next time use less water, and do not stir too much."
+          },
+          {
+            "problem": "Food is too salty",
+            "fix": "Add a peeled raw potato and cook for 10 minutes on low heat, then remove it. Do not add more salt or seasoning."
+          },
+          {
+            "problem": "Stew is too peppery / too hot",
+            "fix": "Add more tomato or a little palm oil, and a pinch of sugar. Cook for 5 more minutes. Serve with salad or cold water."
+          },
+          {
+            "problem": "Food is burnt at the bottom",
+            "fix": "Do not stir the burnt part in. Scoop only the good food from the top into a clean pot, leave the burnt layer behind. Add a slice of bread on top for 5 minutes to absorb the smell, then remove it."
+          },
+          {
+            "problem": "Beans taste bitter",
+            "fix": "You may not have washed them well, or the water was dirty. Next time, wash the beans well and change the first boiling water. For now, add a little more stew, seasoning and palm oil to balance the taste."
+          }
+        ]
+      },
+      "id": "rice-and-beans",
+      "name_en": "Rice and Beans",
+      "name_pidgin": "Rice and Beans",
+      "pidgin": {
+        "ingredients": [
+          "2 cups brown cowpeas / black-eyed beans",
+          "2 cups long-grain parboiled rice",
+          "4 big fresh tomatoes",
+          "2 red bell peppers (tatashe)",
+          "2 scotch bonnet peppers (atarodo)",
+          "1 big onion",
+          "1/2 cup palm oil or vegetable oil",
+          "2 seasoning cubes",
+          "1 teaspoon curry powder",
+          "Salt as e sweet you",
+          "Water, as you need am",
+          "Optional: smoked fish, crayfish, or boiled meat"
+        ],
+        "intro": "Classic Nigerian Rice and Beans with stew. E dey fill belle, e cheap, and e sweet well well. E go serve 4 people.",
+        "steps": [
+          "Pick beans remove stone, wash am, then boil am for plenty water for 30-40 minutes until e soft. Drain am and keep am aside.",
+          "Wash the rice and keep am aside.",
+          "Blend tomatoes, peppers, scotch bonnet and half onion until e smooth.",
+          "Heat oil for pot. Fry the remaining onion wey you slice for 2 minutes, then add the blended mix and cook for 12-15 minutes until e thick.",
+          "Add seasoning cubes, curry, salt, and crayfish or smoked fish if you dey use am. Stir am.",
+          "Add the beans wey don boil and the rice wey you wash. Stir well.",
+          "Add water - just enough make e cover rice and beans small. Cover am and cook for low heat for 25-30 minutes.",
+          "Check say rice don soft and water don dry. Stir am gently, leave am covered for 5 minutes, then serve am hot with stew, plantain or salad."
+        ],
+        "tips": [
+          "Boil beans separately first - if you cook dem together from raw, rice go overcook before beans soft.",
+          "Palm oil na im give the classic colour and flavour, but vegetable oil still work."
+        ],
+        "precautions": [
+          "Wash your hand before you start, and wash am again after you touch atarodo - e dey burn eye and skin.",
+          "Pick stone comot from beans well well. Stone for food fit break tooth.",
+          "Boiling water and hot oil dey splash. Stand small back when you add things inside hot pot, and no allow children near.",
+          "Beans must soft before you eat am. Beans wey never cook well fit worry belle - boil am until e really soft.",
+          "No leave pot for fire without watching am. Reduce heat if e dey boil over.",
+          "Off gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "problem": "Beans still hard",
+            "fix": "No eat am yet. Add hot water and boil am longer, 15-20 more minutes, until e really soft. Next time, soak beans overnight, or boil am alone first before you add rice."
+          },
+          {
+            "problem": "Rice hard / e never cook well",
+            "fix": "Sprinkle small hot water on top of rice and beans, cover tight, and cook for very low heat for 10 more minutes. Taste before you serve."
+          },
+          {
+            "problem": "Food too watery / e turn to mush",
+            "fix": "Remove the lid, cook for medium heat for 5 minutes to dry the water. Next time use less water, and no stir am too much."
+          },
+          {
+            "problem": "Food too salty",
+            "fix": "Add one peeled raw potato and cook for 10 minutes for low heat, then remove am. No add more salt or seasoning."
+          },
+          {
+            "problem": "Stew too peppery / too hot",
+            "fix": "Add more tomato or small palm oil, and small sugar. Cook for 5 more minutes. Serve with salad or cold water."
+          },
+          {
+            "problem": "Food burn for bottom",
+            "fix": "No stir the burnt part enter. Carry only the good food from top go clean pot, leave the burnt layer behind. Add one slice of bread on top for 5 minutes to absorb the smell, then remove am."
+          },
+          {
+            "problem": "Beans dey taste bitter",
+            "fix": "You fit never wash am well, or the water dirty. Next time, wash beans well and change the first boiling water. For now, add small more stew, seasoning and palm oil to balance the taste."
+          }
+        ]
+      },
+      "servings": 4,
+      "time_minutes": 70
+    }
+  ],
+  "languages": [
+    "english",
+    "pidgin"
+  ]
+}
