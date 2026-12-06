@@ -151,7 +151,9 @@ async function start() {
   // Pairing code (no QR needed): set PHONE_NUMBER in Railway, e.g. 2348012345678
   // The bot logs an 8-digit code, you enter it in WhatsApp > Linked devices > Link with phone number instead.
   const PHONE_NUMBER = (process.env.PHONE_NUMBER || '').replace(/[^0-9]/g, '');
-  if (!state.creds.registered && PHONE_NUMBER) {
+  let pairingRequested = false;
+  if (!state.creds.registered && PHONE_NUMBER && !pairingRequested) {
+    pairingRequested = true;
     setTimeout(async () => {
       try {
         const code = await sock.requestPairingCode(PHONE_NUMBER);
@@ -167,7 +169,7 @@ async function start() {
     if (connection === 'close') {
       const shouldReconnect = lastDisconnect?.error?.output?.statusCode !== DisconnectReason.loggedOut;
       console.log('Connection closed, reconnect:', shouldReconnect);
-      if (shouldReconnect) start();
+      if (shouldReconnect) setTimeout(start, 30000); // wait 30s, so pairing codes don't flood
     } else if (connection === 'open') console.log('Chef Padi connected to WhatsApp ✅');
   });
 
