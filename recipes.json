@@ -296,6 +296,756 @@
       },
       "servings": 4,
       "time_minutes": 70
+    },
+    {
+      "difficulty": "Easy",
+      "english": {
+        "ingredients": [
+          "1 kg goat meat, cut into bite-size pieces",
+          "2 scotch bonnet peppers (atarodo), blended or pounded",
+          "1 large onion, sliced",
+          "2 tablespoons pepper soup spice mix",
+          "1 teaspoon ground uziza seeds (optional)",
+          "A handful of scent leaves (efirin), washed",
+          "2 seasoning cubes",
+          "Salt to taste",
+          "Water, as needed",
+          "Optional: yam pieces or boiled plantain to serve"
+        ],
+        "intro": "Hot, spicy Nigerian Pepper Soup with goat meat. Perfect for cold weather or when you need to sweat small. Serves 4.",
+        "precautions": [
+          "Wash your hands before you start, and wash them again after touching atarodo - it burns your eyes and skin.",
+          "Atarodo is very hot. Do not touch your eyes, nose or mouth after handling it. Wash your hands with soap.",
+          "Steam from the pot is very hot. Lift the lid away from your face, not towards it.",
+          "Make sure the meat is fully cooked and tender before serving. Taste one piece first.",
+          "Do not leave the pot unattended on fire. Turn off the gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Add more water and a little salt, and boil for 5 more minutes. Serve with boiled yam or plantain to balance the heat. Next time use 1 atarodo instead of 2.",
+            "problem": "Soup is too peppery / too hot"
+          },
+          {
+            "fix": "Add hot water, cover, and boil for 15-20 more minutes until tender. Goat meat is stubborn - give it time.",
+            "problem": "Meat is still hard"
+          },
+          {
+            "fix": "Add a little more pepper soup spice, seasoning and salt, then boil for 5 more minutes. Fresh scent leaves at the end lift the flavour.",
+            "problem": "Soup tastes flat / no flavour"
+          },
+          {
+            "fix": "Add more water and a peeled raw potato, boil for 10 minutes, then remove the potato. Do not add more seasoning.",
+            "problem": "Soup is too salty"
+          },
+          {
+            "fix": "Boil with the lid off for 10 minutes to reduce it. Next time, add water small by small.",
+            "problem": "Soup is too watery"
+          }
+        ],
+        "steps": [
+          "Wash the goat meat well and put it in a pot with the sliced onion, seasoning cubes and salt.",
+          "Add water to just cover the meat. Boil for 25-30 minutes until the meat is tender. Goat meat takes time, do not rush it.",
+          "Add the blended atarodo and pepper soup spice. Stir and taste - it should be hot and well seasoned.",
+          "Add more water if you want more soup. Boil for 10 more minutes so the spice enters the meat.",
+          "Add the scent leaves, stir, and boil for 2 more minutes. Do not overcook the leaves.",
+          "Turn off the heat. Serve hot on its own, or with boiled yam or plantain."
+        ],
+        "tips": [
+          "For catfish pepper soup, cook the fish for only 10-12 minutes - fish breaks if you boil it too long.",
+          "Taste before adding more atarodo. You can always add pepper, you cannot remove it."
+        ]
+      },
+      "id": "pepper-soup",
+      "name_en": "Pepper Soup",
+      "name_pidgin": "Pepper Soup",
+      "pidgin": {
+        "ingredients": [
+          "1 kg goat meat, cut am into small pieces",
+          "2 scotch bonnet peppers (atarodo), blended or pounded",
+          "1 big onion, sliced",
+          "2 tablespoons pepper soup spice mix",
+          "1 teaspoon ground uziza seeds (optional)",
+          "Small scent leaves (efirin), washed",
+          "2 seasoning cubes",
+          "Salt as e sweet you",
+          "Water, as you need am",
+          "Optional: yam pieces or boiled plantain to serve"
+        ],
+        "intro": "Hot, spicy Nigerian Pepper Soup with goat meat. E good for cold weather or when you wan sweat small. E go serve 4 people.",
+        "precautions": [
+          "Wash your hand before you start, and wash am again after you touch atarodo - e dey burn eye and skin.",
+          "Atarodo dey hot well well. No touch your eye, nose or mouth after you handle am. Wash your hand with soap.",
+          "Steam from pot dey very hot. Lift lid comot from your face, no bring am near face.",
+          "Make sure meat don cook well and soft before you serve. Taste one piece first.",
+          "No leave pot for fire without watching am. Off gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Add more water and small salt, boil for 5 more minutes. Serve with boiled yam or plantain to balance the heat. Next time use 1 atarodo instead of 2.",
+            "problem": "Soup too peppery / too hot"
+          },
+          {
+            "fix": "Add hot water, cover, and boil for 15-20 more minutes until e soft. Goat meat stubborn - give am time.",
+            "problem": "Meat still hard"
+          },
+          {
+            "fix": "Add small more pepper soup spice, seasoning and salt, then boil for 5 more minutes. Fresh scent leaves for end dey lift flavour.",
+            "problem": "Soup taste flat / no flavour"
+          },
+          {
+            "fix": "Add more water and one peeled raw potato, boil for 10 minutes, then remove potato. No add more seasoning.",
+            "problem": "Soup too salty"
+          },
+          {
+            "fix": "Boil am with lid off for 10 minutes make e reduce. Next time, add water small small.",
+            "problem": "Soup too watery"
+          }
+        ],
+        "steps": [
+          "Wash the goat meat well, put am for pot with sliced onion, seasoning cubes and salt.",
+          "Add water make e just cover the meat. Boil for 25-30 minutes until meat soft. Goat meat dey take time, no rush am.",
+          "Add the blended atarodo and pepper soup spice. Stir am and taste - e suppose hot and well seasoned.",
+          "Add more water if you wan more soup. Boil for 10 more minutes make spice enter meat well.",
+          "Add scent leaves, stir, and boil for 2 more minutes. No overcook the leaves.",
+          "Off the heat. Serve am hot alone, or with boiled yam or plantain."
+        ],
+        "tips": [
+          "For catfish pepper soup, cook fish for only 10-12 minutes - fish dey break if you boil am too long.",
+          "Taste before you add more atarodo. You fit always add pepper, you no fit remove am."
+        ]
+      },
+      "servings": 4,
+      "time_minutes": 45
+    },
+    {
+      "difficulty": "Easy",
+      "english": {
+        "ingredients": [
+          "1 pack Indomie instant noodles (any flavour)",
+          "1 egg",
+          "1/2 tin sardine (optional)",
+          "1 small onion, sliced",
+          "1 scotch bonnet pepper (atarodo), sliced (optional)",
+          "1 small carrot, diced",
+          "A handful of cabbage or green beans, sliced",
+          "1 tablespoon vegetable oil",
+          "Water, as needed"
+        ],
+        "intro": "Student-style Indomie Special with egg, sardine and vegetables. Quick, filling and very satisfying. Serves 1.",
+        "precautions": [
+          "Wash your hands before you start, and wash them again after touching atarodo.",
+          "Boiling water splashes. Drain the noodles carefully, away from your body.",
+          "Make sure the egg is fully cooked before eating.",
+          "Do not leave the pot unattended on fire. Turn off the gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Cook with the lid off on medium heat for 2 minutes to dry the water. Next time, drain more water before adding seasoning.",
+            "problem": "Noodles are too watery"
+          },
+          {
+            "fix": "Add a little hot water and more vegetables. Next time, use only half the seasoning packet if you add sardine.",
+            "problem": "Noodles are too salty"
+          },
+          {
+            "fix": "Nothing can fully fix mushy noodles, but drain the water and fry them in a little oil for 2 minutes. Next time, cook for 3 minutes total, not more.",
+            "problem": "Noodles are mushy / overcooked"
+          },
+          {
+            "fix": "Add a little more noodles or eat it with bread and cold water. Next time use half atarodo, or none.",
+            "problem": "Too peppery / too hot"
+          },
+          {
+            "fix": "Next time, fry the egg separately and place it on top. For now, it still tastes fine - eat it.",
+            "problem": "Egg scattered everywhere"
+          }
+        ],
+        "steps": [
+          "Boil water in a small pot. Add the noodles and cook for 2 minutes, then drain most of the water, leaving a little.",
+          "Add the noodle seasoning, sliced onion, atarodo, carrot and cabbage. Stir and cook for 1 minute.",
+          "Break the egg into the noodles and stir gently, or fry the egg separately and place it on top.",
+          "Add the sardine with a little of its oil. Stir gently so it does not scatter everywhere.",
+          "Cook for 1-2 more minutes until the noodles are soft but not mushy. Serve hot straight from the pot."
+        ],
+        "tips": [
+          "Do not use too much water - Indomie Special should be moist, not soup.",
+          "Add the vegetables last so they stay crunchy, not soft and tired."
+        ]
+      },
+      "id": "indomie-special",
+      "name_en": "Indomie Special",
+      "name_pidgin": "Indomie Special",
+      "pidgin": {
+        "ingredients": [
+          "1 pack Indomie instant noodles (any flavour)",
+          "1 egg",
+          "1/2 tin sardine (optional)",
+          "1 small onion, sliced",
+          "1 scotch bonnet pepper (atarodo), sliced (optional)",
+          "1 small carrot, diced",
+          "Small cabbage or green beans, sliced",
+          "1 tablespoon vegetable oil",
+          "Water, as you need am"
+        ],
+        "intro": "Student-style Indomie Special with egg, sardine and vegetables. E quick, e dey fill belle, and e sweet well well. E go serve 1 person.",
+        "precautions": [
+          "Wash your hand before you start, and wash am again after you touch atarodo.",
+          "Boiling water dey splash. Drain noodles carefully, comot from your body.",
+          "Make sure egg don cook well before you eat.",
+          "No leave pot for fire without watching am. Off gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Cook am with lid off for medium heat for 2 minutes to dry water. Next time, drain more water before you add seasoning.",
+            "problem": "Noodles too watery"
+          },
+          {
+            "fix": "Add small hot water and more vegetables. Next time, use only half seasoning packet if you add sardine.",
+            "problem": "Noodles too salty"
+          },
+          {
+            "fix": "Nothing fit fully fix mushy noodles, but drain water and fry dem for small oil for 2 minutes. Next time, cook for 3 minutes total, no more.",
+            "problem": "Noodles mushy / overcooked"
+          },
+          {
+            "fix": "Add small more noodles or eat am with bread and cold water. Next time use half atarodo, or none.",
+            "problem": "Too peppery / too hot"
+          },
+          {
+            "fix": "Next time, fry egg separately and put am on top. For now, e still taste fine - chop am.",
+            "problem": "Egg scatter everywhere"
+          }
+        ],
+        "steps": [
+          "Boil water for small pot. Add noodles, cook for 2 minutes, then drain most of the water, leave small.",
+          "Add noodle seasoning, sliced onion, atarodo, carrot and cabbage. Stir and cook for 1 minute.",
+          "Break egg inside noodles and stir gently, or fry egg separately and put am on top.",
+          "Add sardine with small of im oil. Stir gently make e no scatter everywhere.",
+          "Cook for 1-2 more minutes until noodles soft but no turn to mush. Serve am hot straight from pot."
+        ],
+        "tips": [
+          "No use too much water - Indomie Special suppose moist, no be soup.",
+          "Add vegetables last make dem stay crunchy, no soft and tired."
+        ]
+      },
+      "servings": 1,
+      "time_minutes": 15
+    },
+    {
+      "difficulty": "Medium",
+      "english": {
+        "ingredients": [
+          "3 cups long-grain parboiled rice",
+          "2 cups chicken stock",
+          "1 cup mixed vegetables (carrot, green beans, sweet corn, peas)",
+          "1/2 kg chicken or beef liver, diced (optional)",
+          "1 large onion, sliced",
+          "2 scotch bonnet peppers (atarodo), blended",
+          "1/2 cup vegetable oil",
+          "2 teaspoons curry powder",
+          "1 teaspoon thyme",
+          "2 seasoning cubes",
+          "Salt to taste",
+          "Water, as needed"
+        ],
+        "intro": "Nigerian Fried Rice with mixed vegetables and liver or chicken. Colourful, tasty and perfect for parties. Serves 4.",
+        "precautions": [
+          "Wash your hands before you start, and wash them again after touching atarodo.",
+          "Hot oil splashes when you add vegetables. Stand back a little and use a long spoon.",
+          "Make sure liver or chicken is fully cooked before serving - no pink inside.",
+          "Do not leave the pot unattended on fire. Turn off the gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Spread it in a wide pan and fry on medium heat for 5 minutes to dry it. Next time, cook the rice less before frying and use less stock.",
+            "problem": "Rice is mushy"
+          },
+          {
+            "fix": "Sprinkle a little hot stock over it, cover tightly, and cook on low heat for 10 minutes.",
+            "problem": "Rice is hard / undercooked"
+          },
+          {
+            "fix": "Next time, stir-fry them for only 3 minutes and add them near the end. For now, the taste is still fine.",
+            "problem": "Vegetables are too soft"
+          },
+          {
+            "fix": "Add more plain cooked rice or vegetables and stir through. Do not add more seasoning.",
+            "problem": "Rice is too salty"
+          },
+          {
+            "fix": "Add a little more curry powder dissolved in warm stock, stir through, and cook for 5 minutes.",
+            "problem": "Rice has no colour / looks pale"
+          }
+        ],
+        "steps": [
+          "Wash the rice. Cook it in the chicken stock with curry, thyme, seasoning and salt for 20 minutes, until almost soft but not fully cooked. Drain any extra water.",
+          "If using liver or chicken, season and fry it in a little oil until cooked. Set aside.",
+          "Heat oil in a wide pot. Fry the sliced onion and blended atarodo for 3 minutes.",
+          "Add the mixed vegetables and stir-fry for 3-4 minutes. They should stay crunchy.",
+          "Add the cooked rice small by small, stirring gently so the vegetables mix through every spoon.",
+          "Add the fried liver or chicken. Stir, cover, and cook on low heat for 5-10 minutes until the rice is fully soft.",
+          "Serve hot with chicken, salad or plantain."
+        ],
+        "tips": [
+          "Do not fully cook the rice first - it finishes cooking when you fry it, or it will turn mushy.",
+          "Use a wide pot or frying pan so the rice fries instead of steaming."
+        ]
+      },
+      "id": "fried-rice",
+      "name_en": "Fried Rice",
+      "name_pidgin": "Fried Rice",
+      "pidgin": {
+        "ingredients": [
+          "3 cups long-grain parboiled rice",
+          "2 cups chicken stock",
+          "1 cup mixed vegetables (carrot, green beans, sweet corn, peas)",
+          "1/2 kg chicken or beef liver, diced (optional)",
+          "1 big onion, sliced",
+          "2 scotch bonnet peppers (atarodo), blended",
+          "1/2 cup vegetable oil",
+          "2 teaspoons curry powder",
+          "1 teaspoon thyme",
+          "2 seasoning cubes",
+          "Salt as e sweet you",
+          "Water, as you need am"
+        ],
+        "intro": "Nigerian Fried Rice with mixed vegetables and liver or chicken. E colourful, e tasty, and e perfect for party. E go serve 4 people.",
+        "precautions": [
+          "Wash your hand before you start, and wash am again after you touch atarodo.",
+          "Hot oil dey splash when you add vegetables. Stand small back and use long spoon.",
+          "Make sure liver or chicken don cook well before you serve - no pink inside.",
+          "No leave pot for fire without watching am. Off gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Spread am for wide pan and fry for medium heat for 5 minutes to dry am. Next time, cook rice less before frying and use less stock.",
+            "problem": "Rice mushy"
+          },
+          {
+            "fix": "Sprinkle small hot stock on top, cover tight, and cook for low heat for 10 minutes.",
+            "problem": "Rice hard / e never cook well"
+          },
+          {
+            "fix": "Next time, stir-fry dem for only 3 minutes and add dem near end. For now, taste still fine.",
+            "problem": "Vegetables too soft"
+          },
+          {
+            "fix": "Add more plain cooked rice or vegetables and stir through. No add more seasoning.",
+            "problem": "Rice too salty"
+          },
+          {
+            "fix": "Add small more curry powder wey you dissolve for warm stock, stir through, and cook for 5 minutes.",
+            "problem": "Rice no get colour / e pale"
+          }
+        ],
+        "steps": [
+          "Wash rice. Cook am for chicken stock with curry, thyme, seasoning and salt for 20 minutes, until e almost soft but never fully cook. Drain extra water.",
+          "If you dey use liver or chicken, season and fry am for small oil until e cook. Keep am aside.",
+          "Heat oil for wide pot. Fry sliced onion and blended atarodo for 3 minutes.",
+          "Add mixed vegetables and stir-fry for 3-4 minutes. Dem suppose stay crunchy.",
+          "Add cooked rice small small, dey stir gently make vegetables mix for every spoon.",
+          "Add fried liver or chicken. Stir, cover, and cook for low heat for 5-10 minutes until rice fully soft.",
+          "Serve am hot with chicken, salad or plantain."
+        ],
+        "tips": [
+          "No fully cook rice first - e go finish cooking when you fry am, or e go turn to mush.",
+          "Use wide pot or frying pan so rice fry instead of steam."
+        ]
+      },
+      "servings": 4,
+      "time_minutes": 55
+    },
+    {
+      "difficulty": "Easy",
+      "english": {
+        "ingredients": [
+          "3 cups brown cowpeas / black-eyed beans (ewa oloyin if you have it)",
+          "1/2 cup palm oil",
+          "1 large onion, sliced",
+          "2 scotch bonnet peppers (atarodo), blended",
+          "3 large fresh tomatoes, blended (optional)",
+          "2 tablespoons ground crayfish",
+          "2 seasoning cubes",
+          "Salt to taste",
+          "Water, as needed",
+          "Optional: smoked fish, ripe plantain, or yam pieces"
+        ],
+        "intro": "Soft, rich Beans Porridge with palm oil, the way students and families love it. Serves 4.",
+        "precautions": [
+          "Wash your hands before you start, and wash them again after touching atarodo.",
+          "Pick stones from the beans carefully. A stone in food can break a tooth.",
+          "Beans must be very soft before you eat them. Undercooked beans can upset your stomach.",
+          "Hot porridge splashes and burns. Stir with a long spoon and stand back a little.",
+          "Do not leave the pot unattended on fire. Turn off the gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Add hot water and boil for 20 more minutes. Next time, soak the beans overnight before cooking.",
+            "problem": "Beans are still hard"
+          },
+          {
+            "fix": "Cook with the lid off on medium heat for 10 minutes, stirring, and mash some beans to thicken it.",
+            "problem": "Porridge is too watery"
+          },
+          {
+            "fix": "Add a little hot water, stir, and cook for 3 minutes. It should pour slowly from the spoon.",
+            "problem": "Porridge is too thick"
+          },
+          {
+            "fix": "Add a peeled raw potato and cook for 10 minutes, then remove it. Serve with plain yam or bread.",
+            "problem": "Too salty"
+          },
+          {
+            "fix": "Do not stir the burnt part in. Scoop the good porridge from the top into a clean pot and leave the burnt layer behind.",
+            "problem": "Burnt at the bottom"
+          },
+          {
+            "fix": "Add a little more palm oil and serve with plantain or bread. Next time use 1 atarodo.",
+            "problem": "Too peppery / too hot"
+          }
+        ],
+        "steps": [
+          "Pick the beans to remove stones, then wash them well.",
+          "Boil the beans in plenty of water for 35-45 minutes until very soft. Add hot water if it dries up - do not add cold water, it slows the cooking.",
+          "When the beans are soft and the water is thick, add palm oil, blended atarodo, tomatoes if using, onion, crayfish, seasoning and salt.",
+          "Stir well and cook on medium heat for 10-15 minutes, stirring now and then so it does not burn at the bottom.",
+          "Taste and adjust salt. The porridge should be thick and creamy, not watery.",
+          "Serve hot on its own, or with fried plantain, yam or bread."
+        ],
+        "tips": [
+          "A pinch of potash (kaun) makes beans soften faster, but do not overuse it - a little goes far.",
+          "Mash a few beans against the side of the pot with your spoon to make the porridge thicker and creamier."
+        ]
+      },
+      "id": "beans-porridge",
+      "name_en": "Beans Porridge",
+      "name_pidgin": "Beans Porridge",
+      "pidgin": {
+        "ingredients": [
+          "3 cups brown cowpeas / black-eyed beans (ewa oloyin if you get am)",
+          "1/2 cup palm oil",
+          "1 big onion, sliced",
+          "2 scotch bonnet peppers (atarodo), blended",
+          "3 big fresh tomatoes, blended (optional)",
+          "2 tablespoons ground crayfish",
+          "2 seasoning cubes",
+          "Salt as e sweet you",
+          "Water, as you need am",
+          "Optional: smoked fish, ripe plantain, or yam pieces"
+        ],
+        "intro": "Soft, rich Beans Porridge with palm oil, the way students and families love am. E go serve 4 people.",
+        "precautions": [
+          "Wash your hand before you start, and wash am again after you touch atarodo.",
+          "Pick stone comot from beans well well. Stone for food fit break tooth.",
+          "Beans must very soft before you eat am. Beans wey never cook well fit worry belle.",
+          "Hot porridge dey splash and burn. Stir with long spoon and stand small back.",
+          "No leave pot for fire without watching am. Off gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Add hot water and boil for 20 more minutes. Next time, soak beans overnight before cooking.",
+            "problem": "Beans still hard"
+          },
+          {
+            "fix": "Cook am with lid off for medium heat for 10 minutes, dey stir, and mash some beans to thicken am.",
+            "problem": "Porridge too watery"
+          },
+          {
+            "fix": "Add small hot water, stir, and cook for 3 minutes. E suppose pour slowly from spoon.",
+            "problem": "Porridge too thick"
+          },
+          {
+            "fix": "Add one peeled raw potato and cook for 10 minutes, then remove am. Serve with plain yam or bread.",
+            "problem": "Too salty"
+          },
+          {
+            "fix": "No stir burnt part enter. Carry good porridge from top go clean pot, leave burnt layer behind.",
+            "problem": "Burn for bottom"
+          },
+          {
+            "fix": "Add small more palm oil and serve with plantain or bread. Next time use 1 atarodo.",
+            "problem": "Too peppery / too hot"
+          }
+        ],
+        "steps": [
+          "Pick beans remove stone, then wash dem well.",
+          "Boil beans for plenty water for 35-45 minutes until e very soft. Add hot water if e dry - no add cold water, e dey slow cooking.",
+          "When beans don soft and water don thick, add palm oil, blended atarodo, tomatoes if you dey use, onion, crayfish, seasoning and salt.",
+          "Stir well and cook for medium heat for 10-15 minutes, dey stir now and then make e no burn for bottom.",
+          "Taste and adjust salt. Porridge suppose thick and creamy, no watery.",
+          "Serve am hot alone, or with fried plantain, yam or bread."
+        ],
+        "tips": [
+          "Small potash (kaun) dey make beans soft faster, but no overuse am - small don do.",
+          "Mash some beans for side of pot with spoon to make porridge thicker and creamier."
+        ]
+      },
+      "servings": 4,
+      "time_minutes": 70
+    },
+    {
+      "difficulty": "Medium",
+      "english": {
+        "ingredients": [
+          "2 cups ground egusi (melon seeds)",
+          "1/2 kg assorted meat (beef, tripe/shaki, cow skin/kpomo)",
+          "1 medium stockfish, soaked and washed",
+          "1 cup palm oil",
+          "3 scotch bonnet peppers (atarodo), blended",
+          "1 large onion, blended",
+          "3 tablespoons ground crayfish",
+          "A handful of bitter leaf, washed, or ugu (pumpkin leaves)",
+          "2 seasoning cubes",
+          "Salt to taste",
+          "Meat stock, as needed"
+        ],
+        "intro": "Rich Nigerian Egusi Soup with meat, stockfish and bitter leaf. A party favourite. Serves 4.",
+        "precautions": [
+          "Wash your hands before you start, and wash them again after touching atarodo.",
+          "Hot palm oil splashes. Add egusi paste gently, not from a height, and stand back a little.",
+          "Make sure meat is fully cooked and tender before serving, especially tripe and cow skin.",
+          "Wash stockfish and leaves well to remove sand and dirt.",
+          "Do not leave the pot unattended on fire. Turn off the gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Your bitter leaf was not washed enough. Add a little more palm oil, crayfish and seasoning, and cook for 5 minutes. Next time, wash the leaf until the water is almost clear.",
+            "problem": "Soup is too bitter"
+          },
+          {
+            "fix": "Cook it longer - fry the paste well and boil the soup for 10 more minutes until the oil rises.",
+            "problem": "Egusi tastes raw / sandy"
+          },
+          {
+            "fix": "Cook with the lid off for 10 minutes to reduce it. Next time, add stock small by small.",
+            "problem": "Soup is too watery"
+          },
+          {
+            "fix": "Add a little hot meat stock or water, stir, and cook for 3 minutes.",
+            "problem": "Soup is too thick"
+          },
+          {
+            "fix": "Add a little water and more leaves, cook for 5 minutes. Do not add more seasoning.",
+            "problem": "Too salty"
+          },
+          {
+            "fix": "Add a little more palm oil and serve with plenty of swallow. Next time use 2 atarodo instead of 3.",
+            "problem": "Too peppery / too hot"
+          }
+        ],
+        "steps": [
+          "Boil the assorted meat and stockfish with seasoning and salt for 30-40 minutes until tender. Keep the stock - do not throw it away.",
+          "Mix the ground egusi with a little warm water to make a thick paste.",
+          "Heat palm oil in a pot on medium heat. Do not bleach it. Add blended onion and atarodo and fry for 5 minutes.",
+          "Add the egusi paste in small lumps. Do not stir too much at first - let it fry and form curds for 10 minutes, stirring gently now and then.",
+          "Add the meat, stockfish and meat stock. Stir, add crayfish, seasoning and salt. Cook for 10 minutes until the oil rises to the top.",
+          "Add the washed bitter leaf or ugu. Stir and cook for 3-5 more minutes.",
+          "Serve hot with pounded yam, eba, fufu or semo."
+        ],
+        "tips": [
+          "Frying the egusi paste first gives lumps and rich flavour. Boiling it straight gives a smoother soup - both are correct, choose your style.",
+          "Wash bitter leaf well or it will make the whole soup bitter."
+        ]
+      },
+      "id": "egusi-soup",
+      "name_en": "Egusi Soup",
+      "name_pidgin": "Egusi Soup",
+      "pidgin": {
+        "ingredients": [
+          "2 cups ground egusi (melon seeds)",
+          "1/2 kg assorted meat (beef, tripe/shaki, cow skin/kpomo)",
+          "1 medium stockfish, soaked and washed",
+          "1 cup palm oil",
+          "3 scotch bonnet peppers (atarodo), blended",
+          "1 big onion, blended",
+          "3 tablespoons ground crayfish",
+          "Small bitter leaf, washed, or ugu (pumpkin leaves)",
+          "2 seasoning cubes",
+          "Salt as e sweet you",
+          "Meat stock, as you need am"
+        ],
+        "intro": "Rich Nigerian Egusi Soup with meat, stockfish and bitter leaf. Na party favourite. E go serve 4 people.",
+        "precautions": [
+          "Wash your hand before you start, and wash am again after you touch atarodo.",
+          "Hot palm oil dey splash. Add egusi paste gently, no from height, and stand small back.",
+          "Make sure meat don cook well and tender before you serve, especially shaki and kpomo.",
+          "Wash stockfish and leaves well to remove sand and dirt.",
+          "No leave pot for fire without watching am. Off gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Your bitter leaf never wash enough. Add small more palm oil, crayfish and seasoning, cook for 5 minutes. Next time, wash leaf until water almost clear.",
+            "problem": "Soup too bitter"
+          },
+          {
+            "fix": "Cook am longer - fry paste well and boil soup for 10 more minutes until oil rise.",
+            "problem": "Egusi taste raw / sandy"
+          },
+          {
+            "fix": "Cook am with lid off for 10 minutes make e reduce. Next time, add stock small small.",
+            "problem": "Soup too watery"
+          },
+          {
+            "fix": "Add small hot meat stock or water, stir, and cook for 3 minutes.",
+            "problem": "Soup too thick"
+          },
+          {
+            "fix": "Add small water and more leaves, cook for 5 minutes. No add more seasoning.",
+            "problem": "Too salty"
+          },
+          {
+            "fix": "Add small more palm oil and serve with plenty swallow. Next time use 2 atarodo instead of 3.",
+            "problem": "Too peppery / too hot"
+          }
+        ],
+        "steps": [
+          "Boil assorted meat and stockfish with seasoning and salt for 30-40 minutes until e tender. Keep the stock - no throway am.",
+          "Mix ground egusi with small warm water to make thick paste.",
+          "Heat palm oil for pot for medium heat. No bleach am. Add blended onion and atarodo, fry for 5 minutes.",
+          "Add egusi paste for small lumps. No stir too much first - make e fry and form curds for 10 minutes, dey stir gently now and then.",
+          "Add meat, stockfish and meat stock. Stir, add crayfish, seasoning and salt. Cook for 10 minutes until oil rise come top.",
+          "Add washed bitter leaf or ugu. Stir and cook for 3-5 more minutes.",
+          "Serve am hot with pounded yam, eba, fufu or semo."
+        ],
+        "tips": [
+          "Frying egusi paste first dey give lumps and rich flavour. Boiling am straight dey give smoother soup - both correct, choose your style.",
+          "Wash bitter leaf well or e go make whole soup bitter."
+        ]
+      },
+      "servings": 4,
+      "time_minutes": 60
+    },
+    {
+      "difficulty": "Medium",
+      "english": {
+        "ingredients": [
+          "4 bunches efo shoko or ugu leaves, washed and sliced",
+          "1/2 kg assorted meat (beef, tripe/shaki, cow skin/kpomo)",
+          "1 medium stockfish or smoked fish, washed",
+          "6 large red bell peppers (tatashe), blended roughly",
+          "3 scotch bonnet peppers (atarodo), blended",
+          "2 large onions, 1 blended, 1 sliced",
+          "1 cup palm oil",
+          "3 tablespoons ground crayfish",
+          "2 tablespoons locust beans (iru) - optional but classic",
+          "2 seasoning cubes",
+          "Salt to taste"
+        ],
+        "intro": "Yoruba Efo Riro - rich vegetable soup with peppers, palm oil and assorted meat. Serves 4.",
+        "precautions": [
+          "Wash your hands before you start, and wash them again after touching atarodo.",
+          "Wash the leaves very well - sand hides inside efo and ruins the soup.",
+          "Hot palm oil and pepper sauce splash. Stir with a long spoon and stand back a little.",
+          "Make sure meat is fully cooked and tender before serving.",
+          "Do not leave the pot unattended on fire. Turn off the gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Next time, add leaves last and cook for only 3-5 minutes. For now, add a handful of fresh leaves and cook for 2 minutes to freshen it.",
+            "problem": "Leaves turned black / overcooked"
+          },
+          {
+            "fix": "Fry the pepper longer next time. For now, cook with the lid off for 8 minutes to dry it, but add fresh leaves after so they stay green.",
+            "problem": "Soup is too watery"
+          },
+          {
+            "fix": "Wash leaves in plenty of water, changing the water 2-3 times, next time. For now, serve carefully from the top.",
+            "problem": "Sand in the soup"
+          },
+          {
+            "fix": "Add more leaves and a little water, cook for 3 minutes. Do not add more seasoning.",
+            "problem": "Too salty"
+          },
+          {
+            "fix": "Add a little more palm oil and leaves. Serve with plenty of swallow or rice. Next time use 2 atarodo.",
+            "problem": "Too peppery / too hot"
+          },
+          {
+            "fix": "You did not fry it long enough. Cook the sauce longer before adding leaves - until thick and oil separates.",
+            "problem": "Pepper tastes raw"
+          }
+        ],
+        "steps": [
+          "Boil the assorted meat and stockfish with seasoning and salt for 30 minutes until tender. Keep a little stock.",
+          "Blend tatashe, atarodo and 1 onion roughly - not too smooth. Efo riro pepper should have body.",
+          "Heat palm oil in a pot. Fry the sliced onion and iru for 2 minutes, then add the blended pepper.",
+          "Fry the pepper sauce for 12-15 minutes, stirring, until thick and the oil separates. This step is the flavour - do not rush it.",
+          "Add meat, fish, crayfish, seasoning and a little stock. Cook for 5 minutes. Taste for salt.",
+          "Add the sliced leaves. Stir well, cover, and cook for only 3-5 minutes. The leaves should stay green, not turn black.",
+          "Serve hot with pounded yam, eba, amala, rice or boiled yam."
+        ],
+        "tips": [
+          "Do not overcook the leaves. Green efo is fresh efo - 3-5 minutes is enough.",
+          "Roughly blended pepper, not smooth, gives efo riro its correct texture."
+        ]
+      },
+      "id": "efo-riro",
+      "name_en": "Efo Riro",
+      "name_pidgin": "Efo Riro",
+      "pidgin": {
+        "ingredients": [
+          "4 bunches efo shoko or ugu leaves, washed and sliced",
+          "1/2 kg assorted meat (beef, tripe/shaki, cow skin/kpomo)",
+          "1 medium stockfish or smoked fish, washed",
+          "6 big red bell peppers (tatashe), blended roughly",
+          "3 scotch bonnet peppers (atarodo), blended",
+          "2 big onions, 1 blended, 1 sliced",
+          "1 cup palm oil",
+          "3 tablespoons ground crayfish",
+          "2 tablespoons locust beans (iru) - optional but classic",
+          "2 seasoning cubes",
+          "Salt as e sweet you"
+        ],
+        "intro": "Yoruba Efo Riro - rich vegetable soup with peppers, palm oil and assorted meat. E go serve 4 people.",
+        "precautions": [
+          "Wash your hand before you start, and wash am again after you touch atarodo.",
+          "Wash leaves very well - sand dey hide inside efo and e dey spoil soup.",
+          "Hot palm oil and pepper sauce dey splash. Stir with long spoon and stand small back.",
+          "Make sure meat don cook well and tender before you serve.",
+          "No leave pot for fire without watching am. Off gas / cooker when you finish."
+        ],
+        "remedies": [
+          {
+            "fix": "Next time, add leaves last and cook for only 3-5 minutes. For now, add small fresh leaves and cook for 2 minutes to freshen am.",
+            "problem": "Leaves turn black / overcooked"
+          },
+          {
+            "fix": "Fry pepper longer next time. For now, cook am with lid off for 8 minutes to dry am, but add fresh leaves after make dem stay green.",
+            "problem": "Soup too watery"
+          },
+          {
+            "fix": "Wash leaves for plenty water, change water 2-3 times, next time. For now, serve carefully from top.",
+            "problem": "Sand for soup"
+          },
+          {
+            "fix": "Add more leaves and small water, cook for 3 minutes. No add more seasoning.",
+            "problem": "Too salty"
+          },
+          {
+            "fix": "Add small more palm oil and leaves. Serve with plenty swallow or rice. Next time use 2 atarodo.",
+            "problem": "Too peppery / too hot"
+          },
+          {
+            "fix": "You never fry am long enough. Cook sauce longer before you add leaves - until e thick and oil separate.",
+            "problem": "Pepper taste raw"
+          }
+        ],
+        "steps": [
+          "Boil assorted meat and stockfish with seasoning and salt for 30 minutes until e tender. Keep small stock.",
+          "Blend tatashe, atarodo and 1 onion roughly - no too smooth. Efo riro pepper suppose get body.",
+          "Heat palm oil for pot. Fry sliced onion and iru for 2 minutes, then add blended pepper.",
+          "Fry pepper sauce for 12-15 minutes, dey stir, until e thick and oil separate. Na this step be the flavour - no rush am.",
+          "Add meat, fish, crayfish, seasoning and small stock. Cook for 5 minutes. Taste for salt.",
+          "Add sliced leaves. Stir well, cover, and cook for only 3-5 minutes. Leaves suppose stay green, no turn black.",
+          "Serve am hot with pounded yam, eba, amala, rice or boiled yam."
+        ],
+        "tips": [
+          "No overcook leaves. Green efo na fresh efo - 3-5 minutes don do.",
+          "Roughly blended pepper, no smooth, na im give efo riro correct texture."
+        ]
+      },
+      "servings": 4,
+      "time_minutes": 50
     }
   ],
   "languages": [
