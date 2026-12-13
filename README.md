@@ -1,6 +1,6 @@
 # Chef Padi — WhatsApp bot
 
-Teaches you how to cook Nigerian dishes, starting with Jollof Rice and Rice and Beans. Interactive, step-by-step, friendly — like cooking with a friend. English and Pidgin.
+Teaches you how to cook Nigerian dishes — eight so far: Jollof Rice, Rice and Beans, Pepper Soup, Indomie Special, Fried Rice, Beans Porridge, Egusi Soup and Efo Riro. Interactive, step-by-step, friendly — like cooking with a friend. English and Pidgin.
 
 ## v4 — what it is now
 
@@ -15,7 +15,8 @@ Teaches you how to cook Nigerian dishes, starting with Jollof Rice and Rice and 
 ```
 User: hi
 Bot: 👋 Hello my friend! I am Chef Padi, your kitchen padi...
-     1. Jollof Rice  2. Rice and Beans
+     1. Jollof Rice  2. Rice and Beans  3. Pepper Soup  4. Indomie Special
+     5. Fried Rice  6. Beans Porridge  7. Egusi Soup  8. Efo Riro
 User: pidgin
 Bot: Good! I go talk Pidgin from now.
 User: 1
